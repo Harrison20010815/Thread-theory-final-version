@@ -1,0 +1,15 @@
+{
+  "name": "thread_theory_final_ready",
+  "version": "1.0.0",
+  "description": "Thread Theory E-commerce site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9",
+    "express-session": "^1.17.3",
+    "sqlite3": "^5.1.6"
+  }
+}
